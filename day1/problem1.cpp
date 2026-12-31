@@ -1,6 +1,10 @@
 #include <iostream>
 
 int main() {
-    std::cout << "Hello, World!" << std::endl;
-    return 0;
+    int n;
+    std::cin >> n;
+    for (int k = 1; n > 0; k++)
+        for (const char* word : {"PAK", "GANERN"})
+            for (int i = 0; i < k && n > 0; i++, n--)
+                std::cout << word << '\n';
 }
